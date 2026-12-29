@@ -1,0 +1,53 @@
+
+body {
+    background-color: black;
+    margin: 0;
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@font-face {
+    font-family: "bleh";
+    src: url("Biro_Script_reduced.ttf");
+}
+
+.paper-container {
+    position: relative;
+    width: min(90vw, 560px);
+}
+
+#paper {
+    display: block;
+    width: 100%;
+    height: auto;
+    user-select: none;
+    image-rendering: pixelated;
+}
+
+button {
+    position: absolute;
+    left: 25%;
+    bottom: 10%;
+    transform: translateX(-50%);
+    width: max-content;
+    height: auto;
+    padding: 0.2em 0.5em;
+    z-index: 1;
+    border: none;
+    background: transparent;
+    font-family: "bleh" ;
+    font-size: clamp(1.2rem, 5vw, 2.2rem);
+    font-weight: normal;
+    line-height: 1.2;
+    color: black;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: translateX(-50%) scale(1.1);
+}
